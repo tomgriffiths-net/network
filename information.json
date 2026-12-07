@@ -1,8 +1,9 @@
 {
-    "id_name": "network",
+    "id": "network",
     "name": "Network tools (Dev)",
-    "version": 2,
+    "version": "1.2.0",
     "author": "tom",
     "description": "",
-    "dependencies": []
+    "dependencies": [],
+    "operatingSystems": []
 }
